@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Cities | Перекладено @CubeCraftStudio",
+    "description": "Зарослі Міста та Баланс Луту: Ranzie's Overgrown Cities",
+    "uuid": "60bcfea1-f3f5-4a17-a733-ac6947374aac",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b539f003-98f2-4c67-9fe9-68b25ecf041b",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

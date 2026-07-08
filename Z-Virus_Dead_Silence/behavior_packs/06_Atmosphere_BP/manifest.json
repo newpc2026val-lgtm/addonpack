@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Atmosphere | Перекладено @CubeCraftStudio",
+    "description": "Атмосфера та Пори Року: Immersive Ambient Sounds, Seasons Addon",
+    "uuid": "7d1e20d2-fc1b-486a-92b8-eb3d4e578d2f",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "ecb45dbd-8962-4086-bfb8-36970da86fec",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

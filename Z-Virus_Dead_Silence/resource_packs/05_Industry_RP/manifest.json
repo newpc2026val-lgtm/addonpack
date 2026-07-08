@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Industry | Перекладено @CubeCraftStudio",
+    "description": "Промисловість та Транспорт: Factory, Minecarts Add-on",
+    "uuid": "58c92846-f192-4f8b-8068-1f25ed4793b6",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "4b1a8ebc-38f9-40ab-a05a-e768086bc846",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

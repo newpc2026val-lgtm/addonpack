@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Medical | Перекладено @CubeCraftStudio",
+    "description": "Медицина та Харчування: DyingDayZ Reborn (тільки їжа, медикаменти та анімації)",
+    "uuid": "dc5dba7c-7fd3-4f65-b74e-6c5ff32c606c",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "2b5281bd-44ef-413a-9c6f-4d94c656c61e",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

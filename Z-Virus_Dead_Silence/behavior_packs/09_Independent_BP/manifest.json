@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Independent | Перекладено @CubeCraftStudio",
+    "description": "Незалежні Модулі: Water & Temperature System, East Asia Conflict, Animation Vietnam",
+    "uuid": "6297482a-0090-4022-9217-7e0b850380a6",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "32302e78-b72b-4379-89fb-93677d35ec7e",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

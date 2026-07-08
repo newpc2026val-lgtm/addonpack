@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus WorldGen | Перекладено @CubeCraftStudio",
+    "description": "Генерація Світу, Івенти та Моби: Basic Structure Generation, Rotten Lands, More Events, Structures Plus, Medieval Structures",
+    "uuid": "0837cffb-bb80-4a41-ae3d-bbe1607ba2e1",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "c0412f9f-b5a2-43ef-9fb2-d70aaa520ce9",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

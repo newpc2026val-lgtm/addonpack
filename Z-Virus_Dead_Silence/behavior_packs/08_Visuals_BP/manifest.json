@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Visuals | Перекладено @CubeCraftStudio",
+    "description": "Уніфікований Візуальний Пак: Realistic Rain, Classic fix, Intro, GUI, Trades Preview, La Nature, Smooth Nostalgia, Grafika Shader (Subpacks: Standard, Vfxcore+, 32x Nostalgia, Shaders Active)",
+    "uuid": "428146cf-0f39-44f4-acd5-cf6f432acf4c",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "c6a3c3f5-03bf-4edc-b2c7-a28284c533af",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

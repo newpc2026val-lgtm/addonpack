@@ -1,0 +1,49 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Core | Перекладено @CubeCraftStudio",
+    "description": "Ядро збірки: Utility Tools, Aether Moa, No Tree Punching, Security Turrets, Iron Chests, Day to Day, Cave Dweller, Rotator Block, Locked Chests, Item Physics, Dynamic Light, Rise and Survive, Connected Glass, NatureCraft, Smooth Craft",
+    "uuid": "e6a186fa-5192-4b02-acf5-6eb7bb15a218",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e0b149aa-4f2b-4e5c-8555-086870cf6fd3",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.10.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.2.0"
+    }
+  ]
+}

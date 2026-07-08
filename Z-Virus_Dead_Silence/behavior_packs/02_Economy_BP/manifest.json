@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Economy | Перекладено @CubeCraftStudio",
+    "description": "Життєзабезпечення та Економіка Села: Overhauled Villages, Overhauled Farming & Food",
+    "uuid": "ab82c500-be24-4ee6-a050-ab8d1afc24cb",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "22f5af6d-cc93-4247-9b5e-8369c4a1ece3",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

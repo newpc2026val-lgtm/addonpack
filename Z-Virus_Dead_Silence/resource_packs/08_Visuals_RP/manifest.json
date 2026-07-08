@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Z-Virus Visuals | Перекладено @CubeCraftStudio",
+    "description": "Уніфікований Візуальний Пак: Realistic Rain, Classic fix, Intro, GUI, Trades Preview, La Nature, Smooth Nostalgia, Grafika Shader (Subpacks: Standard, Vfxcore+, 32x Nostalgia, Shaders Active)",
+    "uuid": "ca661beb-066c-4d96-98e6-3463ef2083fa",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      113
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a3d0d057-807e-48ef-9f74-4686650f8c44",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "01_Standard",
+      "name": "Standard",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "02_Vfxcore",
+      "name": "Vfxcore+",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "03_Nostalgia",
+      "name": "32x Nostalgia",
+      "memory_tier": 2
+    },
+    {
+      "folder_name": "04_Shaders",
+      "name": "Shaders Active",
+      "memory_tier": 3
+    }
+  ],
+  "capabilities": [
+    "chemistry_1.0.0"
+  ]
+}
